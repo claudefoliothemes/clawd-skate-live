@@ -1,0 +1,23 @@
+{
+  "name": "clawd-skate-live",
+  "version": "0.1.0",
+  "description": "Pixel Clawd, in sunglasses and a backwards cap, riding a skateboard through a city at night that goes by for ever, drawn live on your graphics card: a big moon, far towers with their windows lit, nearer blocks with neon signs, a painted brick wall, street lamps, and a sidewalk with things in the way. It jumps the traffic cones and hydrants, flips the board under itself on some of them, and grinds along every rail with sparks coming off the back. A press anywhere is one more jump, and your pointer lights up the windows near it. With quiet sound you can turn on. An unofficial fan theme, not made by or affiliated with Anthropic.",
+  "author": {
+    "name": "paul",
+    "url": "https://claudefolio.com/u/paul"
+  },
+  "homepage": "https://github.com/claudefoliothemes/clawd-skate-live",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop",
+    "clawd",
+    "fan-theme",
+    "pixel-art",
+    "skateboard",
+    "city",
+    "night",
+    "live"
+  ],
+  "repository": "https://github.com/claudefoliothemes/clawd-skate-live"
+}

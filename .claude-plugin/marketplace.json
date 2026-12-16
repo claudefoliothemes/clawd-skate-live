@@ -1,0 +1,17 @@
+{
+  "name": "clawd-skate-live",
+  "owner": {
+    "name": "paul",
+    "url": "https://claudefolio.com/u/paul"
+  },
+  "metadata": {
+    "description": "An unofficial Clawd fan theme for the Claude Code desktop app: pixel Clawd skateboarding through a city at night."
+  },
+  "plugins": [
+    {
+      "name": "clawd-skate-live",
+      "source": "./",
+      "description": "An unofficial fan theme: pixel Clawd in sunglasses and a backwards cap, skateboarding through an endless city at night, jumping cones and grinding rails."
+    }
+  ]
+}
